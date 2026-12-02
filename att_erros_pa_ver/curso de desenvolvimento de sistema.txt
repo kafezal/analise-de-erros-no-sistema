@@ -1,0 +1,165 @@
+curso de desenvolvimento de sistemas
+de Samuel Augusto da Silva
+professor joão murillo
+data: 30/11/2026
+
+teste da caixa preta:
+
+A)
+*Valor da compra 
+Válido: maior que zero
+exemplos de entrada: 200, "comum"
+resultado esperado: continuou a operação
+
+*Valor da compra 
+Inválido: zero ou negativo
+exemplo de entrada: -120, "comum"
+resultado esperado: erro no sistema
+
+*Tipo de cliente 
+Válido: comum ou premium
+exemplo de entrada: 300, "comum"
+resultado esperado: o resultado do sistema com desconto de 15-  285.0
+
+*Tipo de cliente 
+Inválido: qualquer outro texto
+exemplo de entrada: 300, "padeiro"
+resultado esperado
+
+*Desconto premium 
+Compra abaixo de R$ 200,00
+exemplo de entrada: 100, "premium"
+resultado esperado: não haver desconto
+
+*Desconto premium 
+Compra a partir de R$ 200,00
+exemplo de entrada: 240, "premium"
+resultado esperado: o desconto de 24 
+
+*Desconto comum 
+Compra abaixo de R$ 300,00
+exemplo esperado: 200, "comum"
+resultado esperado: não houve desconto
+
+*Desconto comum 
+Compra a partir de R$ 300,00
+exemplo de entrada: 400, "comum"
+resultado esperado: desconto de 20
+
+B)
+*entrada sugerida: 120, "comum"
+saída esperada: 120
+saída obtida: 120
+
+*entrada sugerida: 260, "premium"
+saída esperada: 234
+saída obtida: 234
+
+*entrada sugerida: 400, "comum"
+saída esperada: 380
+saída obtida: 380
+
+C)
+*1-
+id=1
+valor=500
+tipo=comum
+esperado=475
+obtido=475
+passou=sim
+
+*2-
+id=2
+valor=100
+tipo=comum
+esperado=100
+obtido=100
+passou=sim
+
+*3-
+id=3
+valor=0,5
+tipo=comum
+esperado=0.5
+obtido=0.5
+passou=sim
+
+*4-
+id=4
+valor=1 * 200
+tipo=comum
+esperado=200
+obtido=200
+passou=sim
+
+*5-
+id=5
+valor=600
+tipo=premium
+esperado=540
+obtido=540
+passou=sim
+
+*6-
+id=6
+valor=100 - 2000
+tipo=premium
+esperado=erro
+obtido=erro
+passou=sim
+
+*7-
+id=7
+valor=80
+tipo=premium
+esperado=80
+obtido=80
+passou=sim
+
+*8-
+id=8
+valor=440 * 1/2
+tipo=premium
+esperado=396
+obtido=198
+passou=não
+
+teste da caixa branca:
+
+A)
+1- quatro condições
+
+2- os dois primeiros sendo true ou false, mas os ultimos dois somente true e false
+
+3- somente depois dos dois primeiros; somente os dois primeiros sendo false
+
+4- a regra de negócio pode ser alterada de forma dada pela captação desejada durante a negociação, mas o operador agem com passos fixos, sendo o seu manuseio podendo causar pelo programador erros
+
+B)
+*valor <=0
+caso de teste: (-800, comum)
+resultados da condição: primeira condição trava no false devido o valor menor q 0
+executado: não
+
+*tipo_cliente inválido
+caso de teste: (800, padeiro)
+resultados da condição: segunda condição travada por não ser premium ou comum
+executado: não
+
+*tipo_cliente == "premium"
+caso de teste: (800, premium)
+resultados da condição: as duas primera deu TRUE, após executou a terceira como TRUE por conta do valor
+executado: sim
+
+*valor > 200 (premium)
+caso de teste: (300, premium)
+resultados da condição: as duas primera deu TRUE, após executou a terceira como TRUE por conta do valor e depois realizou o calculo do desconto
+executado: sim
+
+*valor >= 300 (comum)
+caso de teste: (500, comum)
+resultados da condição: as duas primera deu TRUE, após executou a terceira como FALSE e entoru para a quarta como TRUE por conta do valor e depois realizou o calculo do desconto
+executado: sim
+
+C)
+
